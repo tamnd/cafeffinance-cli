@@ -1,0 +1,10 @@
+title       = "cafeffinance"
+baseURL     = "https://cafeffinance-cli.tamnd.com/"
+description = "A command line for cafeffinance."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/cafeffinance-cli"
